@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  Elisat Logo Design - Favicon Version (64x64) mit Zahnarzt-Text
+  Developer bsc Bernd Schreistetter v1.0
+  
+  Optimized for browser favicon display
+  Kompakt design mit "Zahnarzt"-Text und medizinischem Symbol
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  
+  <defs>
+    <linearGradient id="favicon-gradient-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d6efd"/>
+      <stop offset="50%" style="stop-color:#20c997"/>
+      <stop offset="100%" style="stop-color:#0d6efd"/>
+    </linearGradient>
+    <linearGradient id="favicon-gradient-2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#fd7e14"/>
+      <stop offset="80%" style="stop-color:#ffc107"/>
+      <stop offset="100%" style="stop-color:#fff"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Zahn-Icon kompakt mit medizinischem Kreuz -->
+  <path d="M32 14 C20 14 12 22 12 32 C12 42 18 52 30 52 C34 52 38 50 40 50 L44 50 C46 50 48 52 52 52 C58 52 62 44 62 34 C62 24 54 14 40 14 Z" 
+        fill="url(#favicon-gradient-1)" stroke="#fff" stroke-width="1.5"/>
+  
+  <!-- Zahn-Detail -->
+  <path d="M28 24 C24 24 22 27 22 30 L25 30 C26 29 28 28 30 28 C34 28 36 31 36 34 C36 37 33 39 30 39 C26 39 23 36 23 32 C23 29 26 27 30 27 Z" 
+        fill="#f8f9fa" opacity="0.6"/>
+  
+  <!-- Medizinisches Kreuz -->
+  <path d="M34 24 L34 36 L40 36 L40 24 L48 24 L48 30 L40 30 L40 44 L32 44 L32 30 L24 30 Z" 
+        fill="url(#favicon-gradient-2)" opacity="0.9"/>
+  
+  <!-- Text "E" + "Z" als Initial -->
+  <text x="18" y="44" font-family="'Segoe UI', sans-serif" font-size="36" font-weight="bold" fill="#fff">
+    EZ
+  </text>
+  
+</svg>

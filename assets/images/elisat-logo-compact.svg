@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  Elisat Logo Design - Mobile Compact Version (32x32)
+  Developer bsc Bernd Schreistetter v1.0
+  
+  Optimized for mobile navigation and small displays
+  Simplified design with essential elements
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  
+  <defs>
+    <linearGradient id="mobile-gradient-1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d6efd"/>
+      <stop offset="100%" style="stop-color:#20c997"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Zahn-Icon sehr kompakt -->
+  <path d="M16 8 C10 8 6 13 6 19 C6 25 10 29 16 29 C19 29 22 27 24 27 L26 27 C27 27 28 29 30 29 C32 29 32 24 32 20 C32 16 28 8 20 8 Z" 
+        fill="url(#mobile-gradient-1)" stroke="#fff" stroke-width="0.5"/>
+  
+  <!-- Zahn-Detail -->
+  <circle cx="16" cy="20" r="1.5" fill="#fff"/>
+  
+</svg>

@@ -1,0 +1,184 @@
+/*
++========================================================================+
+| ELISAT DENTAL PRACTICE / BSC ONEPAGER                                  |
+| Source code credits and third-party acknowledgements                   |
++========================================================================+
+| Developer: Bernd Schreistetter / b.schreistetter@gmx.de                |
+| Version: 1.0                                                           |
+| Commissioned by: Christoph Pietsch                                     |
++========================================================================+
+| Source code copyright: Bernd Schreistetter                             |
+| Third-party components retain their respective copyrights/licenses.    |
+| Built with Bootstrap 5.3.8, an open-source framework (MIT License).    |
+| Bootstrap copyright: The Bootstrap Authors.                            |
+| License: assets/vendor/bootstrap-LICENSE.txt                           |
+| Bootstrap: @url:`https://getbootstrap.com/`                           |
++========================================================================+
+*/
+
+/* Allow enlarged German text to reflow without clipping or horizontal scroll. */
+body { overflow-wrap: anywhere; }
+#main-nav .navbar-brand { min-width: 0; max-width: 100%; white-space: normal; }
+
+/* Restrained solid surfaces; existing brand colors remain unchanged. */
+#home > section:first-child > .row {
+  box-shadow: 0 12px 30px rgb(21 69 84 / 9%);
+}
+main .card {
+  border-color: #d3e2e5;
+  box-shadow: 0 3px 12px rgb(21 69 84 / 6%);
+}
+main .card[href]:hover {
+  border-color: #7aa9b4;
+  box-shadow: 0 6px 18px rgb(21 69 84 / 12%) !important;
+}
+#home > section:last-child > .row {
+  outline: 1px solid #e0e7e8;
+  outline-offset: -1px;
+}
+#page-tools {
+  position: fixed;
+  z-index: 1025;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(.75rem, env(safe-area-inset-bottom));
+  display: flex;
+  gap: .375rem;
+  align-items: center;
+  padding: .375rem;
+  border: 1px solid #b7cfd5;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 4px 20px rgb(21 69 84 / 14%);
+}
+#page-tools a {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 56px;
+  border-radius: .75rem;
+  color: #155469;
+}
+#page-tools a:hover { background: #e7f4f7; }
+#page-tools :focus-visible {
+  outline: 3px solid #155469;
+  outline-offset: 2px;
+}
+#page-tools svg { width: 36px; height: 42px; transition: transform 180ms ease; }
+.tooth-outline { fill: #f1fbfd; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.tooth-arrow { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+#scroll-down .tooth-arrow { transform: rotate(180deg); transform-origin: 24px 23px; }
+#scroll-top:is(:hover, :focus-visible) svg { transform: translateY(-3px); }
+#scroll-down:is(:hover, :focus-visible) svg { transform: translateY(3px); }
+/* Keep legal links clear of the dock at the end of the document. */
+body:has(#page-tools) footer { padding-bottom: calc(7rem + env(safe-area-inset-bottom)) !important; }
+@media (prefers-reduced-motion: reduce) {
+  #page-tools svg { transition: none; transform: none !important; }
+}
+/* Responsive photo spotlight; no external image processing is required. */
+#team-portrait { position: relative; overflow: hidden; border-radius: var(--bs-border-radius-xl); }
+#team-portrait .team-original { display: block; width: 100%; height: auto; }
+#team-portrait .team-spotlight {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  visibility: hidden;
+  mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+}
+#team-portrait.has-selection .team-original { filter: brightness(.48); }
+#team-portrait.has-selection .team-spotlight { visibility: visible; }
+.team-select {
+  display: inline-block;
+  border: 0;
+  border-bottom: 2px solid #7aa9b4;
+  padding: .5rem .125rem;
+  min-height: 44px;
+  background: transparent;
+  color: #155469;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.team-select:hover, .team-select[aria-pressed="true"] { color: #102f3a; border-bottom-color: #155469; }
+.team-select:focus-visible { outline: 3px solid #155469; outline-offset: 3px; border-radius: .2rem; }
+#team .team-selected { outline: 2px solid #155469; outline-offset: -2px; }
+.team-detail {
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid #b7cfd5;
+  border-left: 3px solid #155469;
+  border-radius: .75rem;
+  background: #fff;
+  color: #212529;
+  box-shadow: 0 3px 12px rgb(21 69 84 / 6%);
+}
+@media (max-width: 767.98px) {
+  #team .team-select, #team-detail, #team-reset, #team-selection-status { display: none !important; }
+  #team-portrait .team-spotlight { display: none; }
+  #team-portrait.has-selection .team-original { filter: none; }
+}
+
+/* A solid, high-contrast closing section with spacious navigation. */
+#page-footer {
+  background: #123d48;
+  color: #e2eff1;
+  border-top: 4px solid #7cd4df;
+  padding: clamp(2.5rem, 5vw, 4.5rem) 0 2rem;
+}
+#page-footer .footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, .8fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  padding-bottom: 2.5rem;
+}
+#page-footer a {
+  color: #e2eff1;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding-block: .5rem;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .3em;
+}
+#page-footer a:hover { color: #fff; text-decoration: underline; }
+#page-footer a:focus-visible { outline: 3px solid #7cd4df; outline-offset: 4px; border-radius: .2rem; }
+#page-footer .footer-brand { display: inline-flex; flex-direction: column; align-items: flex-start; text-decoration: none; margin-bottom: 1.25rem; padding: 0; }
+#page-footer .footer-brand > span:first-child { font-size: 2rem; font-weight: 700; line-height: 1.1; color: #fff; }
+#page-footer .footer-brand-caption { font-size: .9rem; margin-top: .25rem; }
+#page-footer h2 { font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.3; letter-spacing: -.02em; color: #fff; margin-bottom: 1rem; }
+#page-footer .footer-intro p { margin: 0; line-height: 1.7; }
+#page-footer .footer-heading { font-size: 1rem; font-weight: 600; color: #fff; margin-bottom: 1rem; }
+#page-footer .footer-address { font-style: normal; line-height: 1.7; margin-bottom: .5rem; }
+#page-footer .footer-phone { font-size: 1.25rem; font-weight: 600; text-decoration: none; }
+#page-footer .footer-contact-link { display: flex; width: fit-content; gap: .75rem; margin-top: .5rem; }
+#page-footer .footer-nav-list { padding: 0; margin: 0; list-style: none; }
+#page-footer .footer-nav-list a { text-decoration: none; }
+#page-footer .footer-nav-list a:hover { text-decoration: underline; }
+#page-footer .footer-bottom { display: flex; align-items: center; flex-wrap: wrap; column-gap: 2rem; row-gap: .5rem; padding-top: 1.25rem; border-top: 1px solid #557780; font-size: .875rem; }
+#page-footer .footer-bottom p { margin: 0; flex: 1 1 20rem; }
+#page-footer .footer-legal { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+#page-footer .footer-top { gap: .75rem; text-decoration: none; }
+@media (max-width: 991.98px) {
+  #page-footer .footer-main { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  #page-footer .footer-intro { grid-column: 1 / -1; }
+}
+@media (max-width: 575.98px) {
+  #page-footer .footer-main { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  #page-footer .footer-bottom { align-items: flex-start; flex-direction: column; }
+  #page-footer .footer-bottom p { flex: initial; }
+}
+
+@media print {
+  #page-footer { background: #fff; color: #212529; border-color: #adb5bd; padding-top: 1.5rem; }
+  #page-footer :is(a, h2, h3, .footer-brand > span:first-child) { color: #212529; }
+  [data-reveal] { opacity: 1 !important; transition: none !important; }
+  #page-header { position: static !important; }
+  #team-portrait.has-selection .team-original { filter: none; }
+  #team-portrait .team-spotlight { display: none; }
+  #page-tools { display: none; }
+  body:has(#page-tools) footer { padding-bottom: 1.5rem !important; }
+}

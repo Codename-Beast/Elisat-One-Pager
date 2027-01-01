@@ -1,0 +1,84 @@
+/* BSC ONEPAGER — optional solid-color accents.
+ * Developer: bsc Bernd Schreistetter v1.0
+ * Not loaded by the current index.html.
+ * Optional Bootstrap-compatible accent colors.
+ */
+:root {
+  --bs-primary: #0d6efd;
+  --bs-primary-rgb: 13, 110, 253;
+  --accent-coral: #fd7e14;
+  --accent-teal: #20c997;
+  --accent-purple: #6f42c1;
+  --accent-indigo: #6610f2;
+  --bs-info-bg: #cff4fc;
+  --bs-info-border: #17a2b8;
+  --bs-info-color: #0c5460;
+  --bs-info-emphasis: #0e7490;
+  --bs-body-bg: #ffffff;
+  --bs-body-color: #212529;
+  --bs-border-color: #dee2e6;
+}
+
+.btn-primary.cta-accent {
+  background-color: var(--accent-coral) !important;
+  border-color: var(--accent-coral) !important;
+  color: #212529 !important;
+}
+.btn-primary.cta-accent:hover {
+  background-color: #e36a0d !important;
+  border-color: #e36a0d !important;
+}
+.section-accent-1 {
+  background-color: var(--bs-info-bg);
+  border-top: 4px solid var(--bs-info-border);
+}
+.section-accent-2 {
+  background-color: #e8f5e9;
+  border-top: 4px solid var(--accent-teal);
+}
+.section-accent-3 {
+  background-color: #f3e5f5;
+  border-top: 4px solid var(--accent-purple);
+}
+
+/* Legacy selector names retained for compatibility; all fills are solid. */
+.badge-gradient-1 {
+  background-color: var(--bs-info-color);
+  color: #ffffff;
+}
+.badge-gradient-2 {
+  background-color: var(--accent-purple);
+  color: #ffffff;
+}
+.text-gradient-primary {
+  color: var(--bs-primary);
+}
+.border-accent-primary { border-left: 4px solid var(--bs-primary); }
+.border-accent-secondary { border-left: 4px solid var(--accent-teal); }
+.border-accent-accent { border-left: 4px solid var(--accent-coral); }
+.card.hover-accent-primary:hover {
+  border-left: 4px solid var(--bs-primary);
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.15);
+}
+.card.hover-accent-secondary:hover {
+  border-left: 4px solid var(--accent-teal);
+  box-shadow: 0 4px 12px rgba(32, 201, 151, 0.15);
+}
+.footer-accent {
+  background-color: var(--bs-info-bg);
+  border-top: 4px solid var(--bs-primary);
+}
+.text-accent { color: #198754; }
+.alert-accent {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #badc58;
+}
+@media (max-width: 992px) {
+  .section-accent-1, .section-accent-2, .section-accent-3 {
+    border-top-width: 2px;
+  }
+  .border-accent-primary, .border-accent-secondary, .border-accent-accent {
+    border-left-width: 2px;
+  }
+}

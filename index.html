@@ -1,0 +1,308 @@
+<!doctype html>
+<!--
++========================================================================+
+| ELISAT DENTAL PRACTICE / BSC ONEPAGER                                  |
+| Source code credits and third-party acknowledgements                   |
++========================================================================+
+| Developer: Bernd Schreistetter / b.schreistetter@gmx.de                |
+| Version: 1.0                                                           |
+| Commissioned by: Christoph Pietsch                                     |
++========================================================================+
+| Source code copyright: Bernd Schreistetter                             |
+| Third-party components retain their respective copyrights/licenses.    |
+| Built with Bootstrap 5.3.3, an open-source framework (MIT License).    |
+| Bootstrap copyright: The Bootstrap Authors.                            |
+| License: https://github.com/twbs/bootstrap/blob/main/LICENSE           |
+| Bootstrap: @url:`https://getbootstrap.com/`                           |
++========================================================================+
+-->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' file: https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; img-src 'self' file: data: https:; font-src 'self' file: https://cdnjs.cloudflare.com; connect-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; media-src 'none'; upgrade-insecure-requests; block-all-mixed-content">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Ihr Zahnarzt in Braunschweig: Dr. Stephan Elisat. Zahnerhaltung, professionelle Zahnreinigung, Zahnersatz und Bleaching. Lernen Sie unser Team kennen.">
+  <title>Zahnarzt in Braunschweig | Dr. Stephan Elisat</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Zahnarztpraxis Dr. Stephan Elisat">
+  <meta property="og:title" content="Zahnarzt in Braunschweig | Dr. Stephan Elisat">
+  <meta property="og:description" content="Ihr Zahnarzt in Braunschweig: Dr. Stephan Elisat. Zahnerhaltung, professionelle Zahnreinigung, Zahnersatz und Bleaching. Lernen Sie unser Team kennen.">
+  <link rel="icon" type="image/webp" href="assets/images/logo.webp">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <!-- Developer bsc Bernd Schreistetter v1.0 -->
+</head>
+<body>
+  <a class="visually-hidden-focusable fixed-top p-3 bg-white" href="#content">Zum Inhalt springen</a>
+  <header id="page-header" class="bg-body border-top border-info border-4 shadow-sm">
+    <nav id="main-nav" class="navbar navbar-expand-lg container-xl py-2 px-3 bg-body" aria-label="Hauptnavigation">
+      <a class="navbar-brand" href="#home" aria-label="Elisat – Startseite">
+        <span class="d-block fw-bold fs-3 lh-1 text-dark">Elisat</span>
+        <span class="d-block small text-secondary mt-1">Zahnarztpraxis</span>
+      </a>
+      <button id="menu-toggle" class="navbar-toggler d-none" type="button" data-bs-toggle="collapse"
+          data-bs-target="#main-nav-links" aria-controls="main-nav-links" aria-expanded="false" aria-label="Menü">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <div id="main-nav-links" class="navbar-collapse">
+        <ul class="navbar-nav ms-lg-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link py-2 px-lg-2 fw-semibold" href="#home">Start</a></li>
+          <li class="nav-item"><a class="nav-link py-2 px-lg-2 fw-semibold" href="#services">Leistungen</a></li>
+          <li class="nav-item"><a class="nav-link py-2 px-lg-2 fw-semibold" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link py-2 px-lg-2 fw-semibold" href="#contact">Kontakt</a></li>
+          <li class="nav-item"><a class="nav-link py-2 px-lg-2 fw-semibold" href="#legal">Impressum &amp; Datenschutz</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main id="content" tabindex="-1">
+<section id="home" class="" aria-label="Start" tabindex="-1">
+<section class="container-xl pt-3 pt-lg-4" aria-labelledby="welcome-title">
+      <div class="row g-0 align-items-stretch bg-info-subtle rounded-4 overflow-hidden border border-info-subtle">
+        <div class="col-12 col-lg-5 d-flex flex-column justify-content-center p-4 p-xl-5">
+          <h1 id="welcome-title" class="display-5 fw-semibold text-info-emphasis mb-3">HERZLICH WILLKOMMEN IN UNSERER ZAHNARZTPRAXIS</h1>
+          <p class="lead mb-4">Ein gesundes Lächeln beginnt mit Vertrauen.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-primary px-3 py-2" href="#services">Leistungen ansehen <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline-primary px-3 py-2" href="#contact">Kontakt</a>
+          </div>
+        </div>
+        <figure class="col-12 col-lg-7 mb-0"><img src="assets/images/photo-1.webp" class="d-block w-100 h-100 object-fit-cover" width="1346" height="768" alt="Willkommen in der Zahnarztpraxis Dr. Stephan Elisat" decoding="async" fetchpriority="high"></figure>
+      </div>
+    </section>
+    <section class="container-xl py-4 py-lg-5" aria-labelledby="home-services-title">
+      <p class="small fw-semibold text-info-emphasis text-uppercase mb-1">Auf einen Blick</p>
+      <h2 id="home-services-title" class="h2 mb-3">Unsere Leistungen</h2>
+      <ul class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 list-unstyled mb-0">
+        <li class="col">
+          <a class="card h-100 shadow-sm text-decoration-none link-dark" href="#service-1" data-reveal="">
+            <span class="card-body d-flex flex-column align-items-start gap-2">
+              <span class="badge text-bg-info" aria-hidden="true">01</span>
+              <span class="d-flex justify-content-between gap-2 mt-auto w-100 fw-semibold text-break">
+                <span>Jeder natürliche Zahn ist wertvoll</span><span class="text-primary" aria-hidden="true">→</span>
+              </span>
+            </span>
+          </a>
+        </li>
+<li class="col">
+          <a class="card h-100 shadow-sm text-decoration-none link-dark" href="#service-2" data-reveal="">
+            <span class="card-body d-flex flex-column align-items-start gap-2">
+              <span class="badge text-bg-info" aria-hidden="true">02</span>
+              <span class="d-flex justify-content-between gap-2 mt-auto w-100 fw-semibold text-break">
+                <span>Prophylaxe und professionelle Zahnreinigung</span><span class="text-primary" aria-hidden="true">→</span>
+              </span>
+            </span>
+          </a>
+        </li>
+<li class="col">
+          <a class="card h-100 shadow-sm text-decoration-none link-dark" href="#service-3" data-reveal="">
+            <span class="card-body d-flex flex-column align-items-start gap-2">
+              <span class="badge text-bg-info" aria-hidden="true">03</span>
+              <span class="d-flex justify-content-between gap-2 mt-auto w-100 fw-semibold text-break">
+                <span>Prothetik - hochwertiger Zahnersatz</span><span class="text-primary" aria-hidden="true">→</span>
+              </span>
+            </span>
+          </a>
+        </li>
+<li class="col">
+          <a class="card h-100 shadow-sm text-decoration-none link-dark" href="#service-4" data-reveal="">
+            <span class="card-body d-flex flex-column align-items-start gap-2">
+              <span class="badge text-bg-info" aria-hidden="true">04</span>
+              <span class="d-flex justify-content-between gap-2 mt-auto w-100 fw-semibold text-break">
+                <span>Zahnmedizinisches Bleaching</span><span class="text-primary" aria-hidden="true">→</span>
+              </span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </section>
+    <section class="container-xl pb-4 pb-lg-5" aria-labelledby="home-about-title">
+      <div class="row g-0 bg-body-tertiary rounded-4 p-4 p-lg-5">
+        <h2 id="home-about-title" class="col-12 col-md-4 h3">Über Elisat</h2>
+        <div class="col-12 col-md-8"><p>In unserer Praxis stehen Sie und Ihre Zahngesundheit immer im Mittelpunkt.</p>
+        <p>Wir verbinden moderne Zahnmedizin mit persönlicher Betreuung in einer vertrauensvollen Atmosphäre.</p>
+        <p>Ob Vorsorge, ästhetische Zahnmedizin oder Behandlung - wir nehmen uns Zeit für Sie, beraten Sie ausführlich und entwickeln gemeinsam die passende Lösung für Ihre Zahngesundheit.</p>
+        <p>Wir freuen uns auf Ihren Besuch.</p>
+        <p>Dr. Stephan Elisat Zahnarzt und Zahntechniker</p></div>
+      </div>
+    </section>
+</section>
+<section id="services" class="border-top" aria-label="Leistungen" tabindex="-1">
+<section class="container-xl py-4 py-lg-5 px-lg-4">
+      <div class="row gy-4 gx-lg-5 align-items-start">
+        <div class="col-12 col-lg-7">
+          <h2 class="display-6 fw-semibold text-info-emphasis mb-4 text-break">Zahnerhaltung</h2>
+          <p>Wir bieten Ihnen weitestgehend schmerzfreie Behandlungen durch die Verwendung von modernsten Materialien und substanzschonenden Behandlungstechniken.</p>
+          <p>Prothetik</p>
+          <p>Wir bieten Ihnen eine perfekte Versorgung mit hochwertigem Zahnersatz. Dieser wird zum großen Teil im praxiseigenen Zahnlabor hergestellt.</p>
+          <p>Durch die Anwesenheit und Mithilfe unseres Zahntechnikers Peter Großhennig während und nach den Behandlungen wird bei der Anfertigung des Zahnersatzes eine perfekte Ästhetik, Passgenauigkeit und Funktionalität erreicht.</p>
+          <p>Gesunde Zähne</p>
+          <p>Bei uns können Sie sich Ihre Zähne perfekt und professionell reinigen lassen. Unsere Dentalhygienikerin Sabine Heise verfügt über eine langjährige Erfahrung und arbeitet besonders vorsichtig.</p>
+          <p>Mit Hilfe von modernsten Geräten und Reinigungsgeräten ist Ihre Behandlung weitestgehend schmerzfrei.</p><div class="list-group mt-4" role="group" aria-label="Leistungsdetails"><a class="list-group-item list-group-item-action" href="#service-1">Jeder natürliche Zahn ist wertvoll</a><a class="list-group-item list-group-item-action" href="#service-2">Prophylaxe und professionelle Zahnreinigung</a><a class="list-group-item list-group-item-action" href="#service-3">Prothetik - hochwertiger Zahnersatz</a><a class="list-group-item list-group-item-action" href="#service-4">Zahnmedizinisches Bleaching</a></div>
+        </div>
+        <figure class="col-12 col-lg-5 mb-0 order-lg-first" data-reveal=""><img src="assets/images/photo-2.webp" class="img-fluid rounded-4 w-100" width="640" height="640" alt="Bild zur Ansicht Zahnerhaltung" decoding="async" loading="lazy"></figure>
+      </div>
+    </section>
+</section>
+<section id="service-1" class="border-top bg-body-tertiary" aria-label="Leistungsdetail 1" tabindex="-1">
+<section class="container-xl py-4 py-lg-5 px-lg-4">
+      <div class="row gy-4 gx-lg-5 align-items-start">
+        <div class="col-12 col-lg-5">
+          <h3 class="h3 fw-semibold text-info-emphasis mb-4 text-break">Jeder natürliche Zahn ist wertvoll</h3>
+          <p>Der Erhalt Ihrer eigenen Zähne steht für uns an erster Stelle. Moderne Zahnmedizin bietet zwar viele Möglichkeiten des Zahnersatzes, dennoch ist der natürliche Zahn durch nichts zu ersetzen.</p>
+          <p>Auch stark geschädigte Zähne können häufig durch gezielte Behandlungen erhalten werden.</p>
+          <p>Dazu zählen:</p>
+          <p>· Füllungen, Inlays und Kronen zur Stabilisierung geschädigter Zähne.</p>
+          <p>· Behandlung von Zahnfleischerkrankungen, denn gesundes Zahnfleisch ist entscheidend für den Zahnerhalt.</p>
+          <p>· Wurzelkanalbehandlungen, mit denen entzündete oder stark geschädigte Zähne oft gerettet werden können.</p>
+          <p>Unser Ziel ist es, Ihre natürlichen Zähne so lange wie möglich gesund und funktionfähig zu erhalten.</p>
+        </div>
+        <figure class="col-12 col-lg-7 mb-0 order-lg-first" data-reveal=""><img src="assets/images/photo-3.webp" class="img-fluid rounded-4 w-100" width="1800" height="1201" alt="Bild zur Ansicht Jeder natürliche Zahn ist wertvoll" decoding="async" loading="lazy"></figure>
+      </div>
+    </section>
+</section>
+<section id="service-2" class="border-top" aria-label="Leistungsdetail 2" tabindex="-1">
+<section class="container-xl py-4 py-lg-5 px-lg-4">
+      <div class="row gy-4 gx-lg-5 align-items-start">
+        <div class="col-12 col-lg-5">
+          <h3 class="h3 fw-semibold text-info-emphasis mb-4 text-break">Prophylaxe und professionelle Zahnreinigung</h3>
+          <p>Karies und Zahnfleischerkrankungen entstehen häufig durch bakteriellen Zahnbelag (Plaque). Eine regelmäßige Prophylaxe hilft, Zähne und Zahnfleisch langfristig gesund zu erhalten.</p>
+          <p>Unser Prophylaxe-Angebot umfasst je nach Bedarf:</p>
+          <p>· Kontrolle von Zähnen und Zahnfleisch · Professionelle Zahnreinigung · Fluoridierung · Individuelle Mundhygiene</p>
+          <p>Auch bei gründlicher Zahnpflege zu Hause können Beläge an schwer erreichbaren Stellen zurückbleiben. Eine professionelle Zahnreinigung entfernt diese zuverlässig und unterstützt die langfristige Mundgesundheit.</p>
+        </div>
+        <figure class="col-12 col-lg-7 mb-0" data-reveal=""><img src="assets/images/photo-4.webp" class="img-fluid rounded-4 w-100" width="640" height="427" alt="Bild zur Ansicht Prophylaxe und professionelle Zahnreinigung" decoding="async" loading="lazy"></figure>
+      </div>
+    </section>
+</section>
+<section id="service-3" class="border-top bg-body-tertiary" aria-label="Leistungsdetail 3" tabindex="-1">
+<section class="container-xl py-4 py-lg-5 px-lg-4">
+      <div class="row gy-4 gx-lg-5 align-items-start">
+        <div class="col-12 col-lg-4">
+          <h3 class="h3 fw-semibold text-info-emphasis mb-4 text-break">Prothetik - hochwertiger Zahnersatz</h3>
+          <p>Fehlende Zähne können heute komfortabel und ästhetisch ersetzt werden. Je nach Situation stehen verschiedene Möglichkeiten zur Verfügung:</p>
+          <p>· Festsitzende Brücken zum Schließen einzelner Zahnlücken</p>
+          <p>· Kombinierter Zahnersatz bei mehreren fehlenden Zähnen</p>
+          <p>· Implantate für einen sicheren und natürlichen Zahnersatz</p>
+          <p>Unser Ziel ist eine individuelle Versorgung die Ihnen Sicherheit, Komfort und eine natürliche Ästhetik bietet.</p>
+        </div>
+        <figure class="col-12 col-lg-8 mb-0 order-lg-first" data-reveal=""><img src="assets/images/photo-5.webp" class="img-fluid rounded-4 w-100" width="1536" height="1024" alt="Bild zur Ansicht Prothetik - hochwertiger Zahnersatz" decoding="async" loading="lazy"></figure>
+      </div>
+    </section>
+</section>
+<section id="service-4" class="border-top" aria-label="Leistungsdetail 4" tabindex="-1">
+<section class="container-xl py-4 py-lg-5 px-lg-4">
+      <div class="row gy-4 gx-lg-5 align-items-start">
+        <div class="col-12 col-lg-4">
+          <h3 class="h3 fw-semibold text-info-emphasis mb-4 text-break">Zahnmedizinisches Bleaching</h3>
+          <p>Verfärbungen durch Kaffee, Tee, Rotwein oder Nikotin können das natürliche Weiß der Zähne beeinträchtigen.</p>
+          <p>Ein professionelles Bleaching kann Ihre Zähne schonend und effektiv aufhellen und Ihnen zu einem strahlenden Lächeln verhelfen.</p>
+          <p>Wünschen Sie sich hellere Zähne?</p>
+          <p>Wir beraten Sie gerne persönlich und finden die passende Behandlung für Sie.</p>
+        </div>
+        <figure class="col-12 col-lg-8 mb-0 order-lg-first" data-reveal=""><img src="assets/images/photo-6.webp" class="img-fluid rounded-4 w-100" width="1536" height="1024" alt="Bild zur Ansicht Zahnmedizinisches Bleaching" decoding="async" loading="lazy"></figure>
+      </div>
+    </section>
+</section>
+<section id="team" class="bg-body-tertiary border-top" aria-label="Team" tabindex="-1">
+<section class="container-xl py-4 py-lg-5">
+      <h2 class="display-6 fw-semibold text-info-emphasis mb-4">Team</h2>
+      <figure data-reveal=""><img src="assets/images/photo-7.webp" class="img-fluid w-100 rounded-4" width="1800" height="763" alt="Teamfoto von Elisat" decoding="async" loading="lazy"></figure>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3"><article class="col"><div class="card h-100" data-reveal=""><div class="card-body text-break"><h3 class="h5 card-title">MELISSA YANAR</h3><p>· Zahnmedizinische Fachangestellte, Assistenz am Stuhl</p></div></div></article><article class="col"><div class="card h-100" data-reveal=""><div class="card-body text-break"><h3 class="h5 card-title">ANGELA MOSIG</h3><p>· Praxismanagerin · Praxisorganisation · Abrechnung/Verwaltung ·</p></div></div></article><article class="col"><div class="card h-100" data-reveal=""><div class="card-body text-break"><h3 class="h5 card-title">DR. STEPHAN ELISAT</h3><p>· Zahnarzt und Zahntechniker · Ästhetik · Prothetik · Implantologie · Paradontologie · Endodontie · Bleaching · Angstpatientenbetreuung</p></div></div></article><article class="col"><div class="card h-100" data-reveal=""><div class="card-body text-break"><h3 class="h5 card-title">SABINE HEISE</h3><p>· Zahnmedizinische Fachassistentin · Professionelle Zahnreinigung · Individualprophylaxe</p></div></div></article><article class="col"><div class="card h-100" data-reveal=""><div class="card-body text-break"><h3 class="h5 card-title">KATHRIN VOLKMANN</h3><p>· Zahnmedizinische Fachangestellte · Hygienebeauftragte</p></div></div></article><article class="col"><div class="card h-100" data-reveal=""><div class="card-body text-break"><h3 class="h5 card-title">EZGI TEMIZ</h3><p>· Zahnmedizinische Fachangestellte, Assistenz am Stuhl</p></div></div></article></div>
+    </section>
+</section>
+<section id="contact" class="border-top" aria-label="Kontakt" tabindex="-1" itemscope itemtype="https://schema.org/Dentist">
+<section class="container-xl py-4 py-lg-5 px-lg-4">
+      <div class="row gy-4 gx-lg-5 align-items-start">
+        <div class="col-12 col-lg-6">
+          <h2 class="display-6 fw-semibold text-info-emphasis mb-4">Kontakt</h2>
+          <address class="fs-5 text-break">Wir sind für Sie da.<br>
+          Sie haben Fragen zu unseren Behandlungen<br>
+          oder möchten einen Termin vereinbaren?<br>
+          Kontaktieren Sie uns gerne.<br>
+          <span itemprop="name">Zahnarztpraxis Dr. Stephan Elisat</span><br>
+          <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"><span itemprop="streetAddress">Kurt-Schumacher-Straße 2</span><br>
+          <span itemprop="postalCode">38102</span> <span itemprop="addressLocality">Braunschweig</span></span><br>
+          Telefon: <a href="tel:+4953176991" itemprop="telephone">05 31-7 69 91</a><br>
+          E-Mail: <a href="mailto:dr@stephanelisat.de" class="">dr@stephanelisat.de</a><br>
+          Sprechzeiten<br>
+          Montag bis Donnerstag 8:30-12:30, 13:30-17:00<br>
+          Freitags keine Sprechstunde.</address>
+        </div>
+        <figure class="col-12 col-lg-6 mb-0" data-reveal=""><img src="assets/images/photo-8.webp" class="img-fluid rounded-4 w-100" width="1241" height="1300" alt="Kartenausschnitt aus der Vorlage" decoding="async" loading="lazy"><figcaption class="figure-caption mt-2">Barrierefreie Parkplätze an der Praxis</figcaption></figure>
+      </div>
+    </section>
+</section>
+<section id="legal" class="bg-body-tertiary border-top" aria-label="Rechtliches" tabindex="-1">
+<article class="container-xl py-4 py-lg-5 text-break">
+      <div class="row"><div class="col-12 col-lg-9">
+        <h2 class="display-6 fw-semibold text-info-emphasis mb-4">Impressum · Datenschutz</h2>
+        <p class="alert alert-info"><strong>Vor Veröffentlichung prüfen:</strong> Die beigefügten Rechtstexte stammen von der alten Website. Im PDF-Entwurf steht an dieser Stelle nur Blindtext.</p>
+        <section class="mt-4" aria-labelledby="imprint">
+<h3 class="h3" id="imprint" tabindex="-1">Impressum</h3>
+<p>Dr. med. dent. Stephan Elisat<br><br>Kurt-Schumacher-Straße 2<br>38102 Braunschweig<br><br>Telefon 05 31.7 69 91<br>Telefax 05 31.7 12 98<br>Mobil 01 71.5 44 98 30<br><br>mail@elisat-zahnarzt.de<br>www.elisat-zahnarzt.de</p>
+<p>Inhaltlich verantwortlich gemäß § 5 TMG <br>Dr. med. dent. Stephan Elisat<br><br>Berufsbezeichnung<br>Zahnarzt (verliehen in der Bundesrepublik Deutschland)</p>
+<p>Zuständige Aufsichtsbehörde<br>Zahnärztekammer Niedersachsen<br>Kassenzahnärztliche Vereinigung Niedersachsen</p>
+<p>Berufsordnung und andere Gesetze<br>Durch Klicken auf die folgenden Links können die aktuellen Gebührenordnung, Informationen zum Zahnheilkundegesetz und zum Heilberufe Kammergesetz eingesehen werden.</p>
+<p>Haftungshinweis<br>Trotz sorgfältiger inhaltlicher Kontrolle übernehme ich keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
+<p>Urheberrecht<br>Das Urheberrecht an dem Inhalt dieser Webseite oder Teilen davon steht dem Zahnarzt Stephan Elisat oder demjenigen zu, der ein entsprechendes Nutzungsrecht eingeräumt hat.</p>
+</section>
+<section class="mt-4" aria-labelledby="privacy">
+<h3 class="h3" id="privacy" tabindex="-1">Datenschutz</h3>
+<p>Geltungsbereich</p>
+<p>Diese Datenschutzerklärung soll die Nutzer dieser Website gemäß Bundesdatenschutzgesetz und Telemediengesetz über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber mail@elisat.de informieren. Der Websitebetreiber nimmt Ihren Datenschutz sehr ernst und behandelt Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Vorschriften. Bedenken Sie, dass die Datenübertragung im Internet grundsätzlich mit Sicherheitslücken bedacht sein kann. Ein vollumfänglicher Schutz vor dem Zugriff durch Fremde ist nicht realisierbar. <br><br>Zugriffsdaten</p>
+<p>Der Websitebetreiber bzw. Seitenprovider erhebt Daten über Zugriffe auf die Seite und speichert diese als „Server-Logfiles" ab. Folgende Daten werden so protokolliert: • Besuchte Website • Uhrzeit zum Zeitpunkt des Zugriffes • Menge der gesendeten Daten in Byte • Quelle/Verweis, von welchem Sie auf die Seite gelangten • Verwendeter Browser • Verwendetes Betriebssystem • Verwendete IP-Adresse Die erhobenen Daten dienen lediglich statistischen Auswertungen und zur Verbesserung der Website. Der Websitebetreiber behält sich allerdings vor, die Server-Logfiles nachträglich zu überprüfen, sollten konkrete Anhaltspunkte auf eine rechtswidrige Nutzung hinweisen. <br><br>Umgang mit personenbezogenen Daten</p>
+<p>Der Websitebetreiber erhebt, nutzt und gibt Ihre personenbezogenen Daten nur dann weiter, wenn dies im gesetzlichen Rahmen erlaubt ist oder Sie in die Datenerhebung einwilligen. Als personenbezogene Daten gelten sämtliche Informationen, welche dazu dienen, Ihre Person zu bestimmen und welche zu Ihnen zurückverfolgt werden können – also beispielsweise Ihr Name, Ihre E-Mail-Adresse und Telefonnummer. <br><br>Umgang mit Kontaktdaten</p>
+<p>Nehmen Sie mit dem Websitebetreiber durch die angebotenen Kontaktmöglichkeiten Verbindung auf, werden Ihre Angaben gespeichert, damit auf diese zur Bearbeitung und Beantwortung Ihrer Anfrage zurückgegriffen werden kann. Ohne Ihre Einwilligung werden diese Daten nicht an Dritte weitergegeben. <br><br>Rechte des Nutzers: Auskunft, Berichtigung und Löschung</p>
+<p>Sie als Nutzer erhalten auf Antrag Ihrerseits kostenlose Auskunft darüber, welche personenbezogenen Daten über Sie gespeichert wurden. Sofern Ihr Wunsch nicht mit einer gesetzlichen Pflicht zur Aufbewahrung von Daten (z. B. Vorratsdatenspeicherung) kollidiert, haben Sie ein Anrecht auf Berichtigung falscher Daten und auf die Sperrung oder Löschung Ihrer personenbezogenen Daten.</p>
+</section>
+      </div></div>
+    </article>
+</section>
+  </main>
+  <footer id="page-footer" aria-labelledby="footer-title">
+    <div class="container-xl">
+      <div class="footer-main">
+        <section class="footer-intro" aria-labelledby="footer-title">
+          <a class="footer-brand" href="#home" aria-label="Elisat – zur Startseite">
+            <span>Elisat</span><span class="footer-brand-caption">Zahnarztpraxis</span>
+          </a>
+          <h2 id="footer-title">Sind die Zähne gesund,<br>freut sich der Mensch.</h2>
+          <p>Dr. Stephan Elisat<br>Zahnarzt und Zahntechniker</p>
+        </section>
+        <section aria-labelledby="footer-contact-title">
+          <h3 id="footer-contact-title" class="footer-heading">Wir sind für Sie da.</h3>
+          <address class="footer-address">Kurt-Schumacher-Straße 2<br>38102 Braunschweig</address>
+          <a class="footer-phone" href="tel:+495****6991"><i class="fa-solid fa-phone" aria-hidden="true"></i> 05 31-7 69 91</a>
+          <a class="footer-contact-link" href="#contact"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Kontakt &amp; Sprechzeiten</a>
+        </section>
+        <nav aria-labelledby="footer-nav-title">
+          <h3 id="footer-nav-title" class="footer-heading">Entdecken</h3>
+          <ul class="footer-nav-list">
+            <li><a href="#services">Unsere Leistungen</a></li>
+            <li><a href="#team">Unser Team</a></li>
+            <li><a href="#contact">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Zahnarztpraxis Dr. Stephan Elisat · Braunschweig</p>
+        <nav class="footer-legal" aria-label="Rechtliche Informationen">
+          <a href="#imprint">Impressum</a>
+          <a href="#privacy">Datenschutz</a>
+        </nav>
+        <a class="footer-top" href="#home"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Nach oben</a>
+      </div>
+    </div>
+  </footer>
+  <!-- Local JavaScript: Bootstrap first, page behavior last. -->
+  
+  
+  
+  <script defer src="assets/js/helpers.js"></script>
+<script defer src="assets/js/helpers.js"></script>
+</body>
+</html>
