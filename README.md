@@ -3,7 +3,7 @@
 
 ## 🦷 Projektübersicht
 
-**Elisat Zahnarztpraxis One-Pager Website**, eine responsive Bootstrap-5.3.8 Website für eine Zahnarztpraxis.
+**Elisat Zahnarztpraxis One-Pager Website**, eine responsive Bootstrap Website für eine Zahnarztpraxis.
 
 ### 🎯 Zielsetzung
 
@@ -15,31 +15,25 @@
 ### 🎨 Design-Highlights
 
 - **Farben**: Info-Blau (#0d6efd), Teal (#20c997), Coral (#fd7e14)
-- **Responsive**: Mobile-first, Bootstrap Grid
-- **Barrierefreiheit**: ARIA-Labels, Tastaturnavigation, Screenreader-optimiert
+- **Responsive**: Mobile, Desktop
+- **Barrierefreiheit**: ARIA-Labels, Tastaturnavigation, Screenreader optimiert
 
 
 ### 📱 Responsive Breakpoints
 
-- **Mobile**: < 992px (stapelndes Layout)
+- **Mobile**: < 992px 
 - **Tablet**: 992px - 1200px
 - **Desktop**: > 1200px
 
-### 🌐 Browser-Unterstützung
-
-- Chrome, Firefox, Safari, Edge (alle modernen Versionen)
-
 ### 📝 Lizenz
 
-Dieses Projekt wurde entwickelt von **Bernd Schreistetter** für die **Elisat Zahnarztpraxis**.
+Dieses Projekt wurde entwickelt von **Bernd Schreistetter** im Auftrag von Christoph Pietsch für die **Elisat Zahnarztpraxis**.
 
-Bootstrap 5.3.8 ist unter der MIT-Lizenz verfügbar: https://getbootstrap.com/docs/5.3/license/
 
 
 ### 🎓 Credits
 
-- **Bootstrap**: The Bootstrap Authors (MIT License)
-- **Icons**: SVG
+- **Bootstrap**: The Bootstrap Authors ([MIT License](https://getbootstrap.com/docs/5.3/license/))
 - **Bilder**: Praxis-Fotos
 - **Developer**: Bernd Schreistetter
 
